@@ -1,9 +1,8 @@
 # **RACECAR** (Rapid Autonomous Complex-Environment Competing Ackermann-steering Robot) #
-
-###** Introduction**###
+### **Introduction**
 This is the Repository for the RACECAR project. This Wiki will contain detailed step-by-step documentation of the hardware and software used for the project. This project is a scaled-down version (1/10th) of a real Self-driving car. Moreover, the use of Ackermann steering for the drive mechanism unlike the differential drive mechanism used in most of the smaller version robots makes it a realistic robotic platform upon. The whole robot works on **ROS**(Robot Operating System) which is running on a Jetson TX2 platform.
 
-###**Hardware Overview**###
+### **Hardware Overview**
 Here is the list of major components along with their links which were used in this project. In addition to this, a lot of 3D printed parts were used for making the mounts for different sensors.
 
 1. [**Traxxas Ford Fiesta Rally Car**](https://traxxas.com/products/models/electric/ford-fiesta-st-rally)(RC car):  This 1/10th model car was first opened up and then modified with the help of 3D printed parts for proper mounting of sensors and computation unit. A BLDC motor was ordered which has still not been installed in the car. A VESC controller will be used in future to control this BLDC motor directly via Jetson TX2. Currently, a DC motor is being used along with an ESC which is unable to provide any feedback. The major advantage of using VESC along with a BLDC motor will be that it will be able to provide feedback of the current motor RPM. The ESC for the longitudinal velocity and the servo for the steering control are already provided in the car itself. The connection from the radio receiver was removed and instead, they have been connected to an Arduino Nano. The following guides by JetsonHacks will be helpful for setting up the car- [Jetson RACECAR](https://www.jetsonhacks.com/category/robotics/jetson-racecar/page/2/)
@@ -35,7 +34,7 @@ Since the Jetson TX2 has only one USB port, a USB hub is needed for connecting m
 10. [**Redgear Joystick**](https://www.amazon.in/Redgear-Pro-Wireless-Gamepad-Black/dp/B0756CLQWL)(Joy Controller): The wireless joystick is used to control the car manually as well as toggle between manual and autonomous mode.
 
 
-###**Software Overview**###
+### **Software Overview**
 The whole software is based on **Robot Operating System** (ROS) running on the Jetson TX2. Various packages have been used for integrating the sensor data and processing. A brief overview of all the packages that have been used is given below.
 
 1. [**Rosserial**](http://wiki.ros.org/rosserial_arduino/Tutorials) :
